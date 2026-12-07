@@ -126,7 +126,7 @@ Built with Claude Code, hardened iteratively, and in daily use.
 ## Refresh log
 
 - **2026-12-07** — landing page and README: approval lines name the email
-  pilot (since 2026-11-18) without a headcount, since its list will grow. The
+  pilot (since 2026-11-18), without a headcount. The
   second morning briefing's model, which reads its sources with read-only file
   tools, is named under containment and least privilege. A partner's handback
   is routed by plain code. There are four calendar exceptions. The detector
