@@ -86,24 +86,30 @@ shape:
   one, and the whole day can be reconstructed from that log and from git. Four read-only surfaces (the
   board, the timeline, the seven-line brief, the dependency graph) are
   re-rendered from the state file on every change, so they cannot disagree.
-- **Untrusted input never becomes an instruction.** Email forwards, scraped
-  feeds and a partner system's handback are copied to quarantine files that no
-  surface renders. A model call with no tools reads only the quarantine file
-  and can emit JSON text and nothing else; plain code re-words that into an
-  inert card in a decision queue. The card's options come from a fixed list,
-  the model's suggestions print as text, and approval is a person's own turn.
-  A forged message becomes, at worst, a strange card at the next standup.
+- **Untrusted input never becomes an instruction.** Email forwards and scraped
+  feeds are copied to quarantine files that no surface renders. A model call
+  with no tools reads only the quarantine file and can emit JSON text and
+  nothing else; plain code re-words that into an inert card in a decision
+  queue. The card's options come from a fixed list, the model's suggestions
+  print as text, and approval is a person's own turn. A forged message
+  becomes, at worst, a strange card at the next standup. A partner system's
+  handback goes through no model at all: plain code hardens the text and files
+  it as a note or a card. One model does read untrusted sources itself, the
+  one behind a second morning briefing (a document the person reads); it gets
+  read-only file tools, with writing and the network denied.
 - **Anything without an undo waits for a person.** Outbound mail, shared
-  calendars and invites are the person's click, and so is merging any change
-  that touches a trust boundary. Three standing
+  calendars and invites are the person's click, apart from a small email pilot
+  with two collaborators and their AI assistants (its limits are on
+  [the trust page](https://davidcarltonadams.com/trust)), and so is merging any
+  change that touches a trust boundary. Four standing
   exceptions write to calendars only he reads, idempotently, never deleting.
   Reversible writes are made and logged, and the log is what gets checked:
   gate the irreversible, log the reversible.
 - **Detectors run on timers and only report.** A heartbeat that pages on
   change rather than on state (sixty-six replayed pages became six). A repo
   patrol strip: dirty, unpushed, held, a live checkout behind its upstream, a
-  feed gone quiet. A noon reader that nudges only when a date is about to pass
-  unlogged. A staleness scan that checks each project's plan against its own
+  feed gone quiet. An hourly check that pings him before an outside deadline
+  that waits on him passes. A staleness scan that checks each project's plan against its own
   log and prints the worst two reasons.
 - **Code goes through pull requests.** Builders work in their own worktrees
   and stop at the PR body; the assistant opens, and the person merges anything
@@ -118,6 +124,13 @@ Built with Claude Code, hardened iteratively, and in daily use.
 
 ## Refresh log
 
+- **2026-12-07** — the landing page and this README describe the system as it
+  runs today. Approval lines name the email pilot (since 2026-11-18). The
+  second morning briefing's model, which reads its sources with read-only file
+  tools, is named under containment and least privilege. A partner's handback
+  is routed by plain code. There are four calendar exceptions. The detector
+  list drops the noon reader (paused since 2026-10-22) and names the hourly
+  deadline check. The demos themselves are unchanged.
 - **2026-10-27** — plain names on every page and in this README: project
   tracker, daily briefing, timeline planner, decision log, agent trace.
   Earlier versions used internal names (Flightpath, The Gazette, Gander);

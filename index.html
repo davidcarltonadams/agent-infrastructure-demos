@@ -104,11 +104,14 @@ text, and the model's summary on the card points the line out.</p>
 <dt>Prompt-injection containment</dt>
 <dd>When a scheduled job needs a model to read untrusted text, such as a forwarded email
 or a feed, that model has no tools and can only return JSON. Plain code decides what
-the JSON becomes: a card in my queue, or a paragraph in the morning paper.</dd>
+the JSON becomes: a card in my queue, or a paragraph in the morning paper. One job
+works differently: the model behind a second morning briefing, a document I read,
+opens its sources itself with read-only file tools. It can't write anything or go
+online.</dd>
 <dt>Least privilege</dt>
-<dd>The scheduled models that read untrusted text, the morning digest's editor and the
-reader of forwarded mail, run with every tool denied. The job that builds class
-materials gets file tools confined to that day's folders, and no network.</dd>
+<dd>The morning digest's editor and the reader of forwarded mail run with every tool
+denied. The briefing document's model can only read files. The job that builds class
+materials can write only into that day's folders, and has no network.</dd>
 <dt>Human approval for irreversible actions</dt>
 <dd>Mail, file shares and calendar invites go out only when I click, apart from a small
 email pilot with two collaborators and their AI assistants; the
@@ -177,6 +180,8 @@ lines included. There the fence is an instruction in its prompt, backed by permi
 hooks; the hooks are a brake, not a sandbox.</li>
 <li>Sender addresses can be forged, so a forward that says I approved something gets
 checked against what I actually said.</li>
+<li>On the email pilot's threads, the sending tool's checks stand in for my click.
+They match patterns, so a promise written in plain words can get through.</li>
 <li>Prompts and code go to the model providers the system calls, under their
 data-retention terms.</li>
 <li>It's built for one person on one Mac mini, with no multi-user permissions. That
