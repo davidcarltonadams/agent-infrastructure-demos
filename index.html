@@ -104,17 +104,16 @@ text, and the model's summary on the card points the line out.</p>
 <dt>Prompt-injection containment</dt>
 <dd>When a scheduled job needs a model to read untrusted text, such as a forwarded email
 or a feed, that model has no tools and can only return JSON. Plain code decides what
-the JSON becomes: a card in my queue, or a paragraph in the morning paper. One job
-works differently: the model behind a second morning briefing, a document I read,
-opens its sources itself with read-only file tools. It can't write anything or go
-online.</dd>
+the JSON becomes: a card in my queue, or a paragraph in the morning paper. A second
+morning briefing, a document I read, is built differently: its model opens its
+sources itself with read-only file tools, and can't write anything or go online.</dd>
 <dt>Least privilege</dt>
 <dd>The morning digest's editor and the reader of forwarded mail run with every tool
 denied. The briefing document's model can only read files. The job that builds class
-materials can write only into that day's folders, and has no network.</dd>
+materials can write only into its own class-prep folders, and has no network.</dd>
 <dt>Human approval for irreversible actions</dt>
 <dd>Mail, file shares and calendar invites go out only when I click, apart from a small
-email pilot with two collaborators and their AI assistants; the
+email pilot with a short, fixed list of collaborators, some of them AI assistants; the
 <a href="https://davidcarltonadams.com/trust">trust page</a> says how it is limited.
 Reversible writes go ahead and land in a log, and the log is what I audit.</dd>
 <dt>One source of truth, with an audit log</dt>

@@ -94,14 +94,15 @@ shape:
   print as text, and approval is a person's own turn. A forged message
   becomes, at worst, a strange card at the next standup. A partner system's
   handback goes through no model at all: plain code hardens the text and files
-  it as a note or a card. One model does read untrusted sources itself, the
-  one behind a second morning briefing (a document the person reads); it gets
-  read-only file tools, with writing and the network denied.
+  it as a note or a card. A second morning briefing (a document the person
+  reads) is built differently: its model reads its sources itself, with
+  read-only file tools, and writing and the network denied.
 - **Anything without an undo waits for a person.** Outbound mail, shared
-  calendars and invites are the person's click, apart from a small email pilot
-  with two collaborators and their AI assistants (its limits are on
-  [the trust page](https://davidcarltonadams.com/trust)), and so is merging any
-  change that touches a trust boundary. Four standing
+  calendars and invites are the person's click, and so is merging any change
+  that touches a trust boundary. One carve-out: a small email pilot replies to
+  a short, fixed list of collaborators, some of them AI assistants, with no
+  review first; its limits are on
+  [the trust page](https://davidcarltonadams.com/trust). Four standing
   exceptions write to calendars only he reads, idempotently, never deleting.
   Reversible writes are made and logged, and the log is what gets checked:
   gate the irreversible, log the reversible.
@@ -109,7 +110,7 @@ shape:
   change rather than on state (sixty-six replayed pages became six). A repo
   patrol strip: dirty, unpushed, held, a live checkout behind its upstream, a
   feed gone quiet. An hourly check that pings him before an outside deadline
-  that waits on him passes. A staleness scan that checks each project's plan against its own
+  he owes something on. A staleness scan that checks each project's plan against its own
   log and prints the worst two reasons.
 - **Code goes through pull requests.** Builders work in their own worktrees
   and stop at the PR body; the assistant opens, and the person merges anything
@@ -124,8 +125,8 @@ Built with Claude Code, hardened iteratively, and in daily use.
 
 ## Refresh log
 
-- **2026-12-07** — the landing page and this README describe the system as it
-  runs today. Approval lines name the email pilot (since 2026-11-18). The
+- **2026-12-07** — landing page and README: approval lines name the email
+  pilot (since 2026-11-18) without a headcount, since its list will grow. The
   second morning briefing's model, which reads its sources with read-only file
   tools, is named under containment and least privilege. A partner's handback
   is routed by plain code. There are four calendar exceptions. The detector
